@@ -10,7 +10,6 @@ mysqli_query($conn,"INSERT INTO students(name,reg_no)
 VALUES('$name','$reg')");
 
 header("Location:lecturer.php");
-
 }
 ?>
 

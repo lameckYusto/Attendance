@@ -17,7 +17,6 @@ $role = isset($_GET['role']) ? $_GET['role'] : 'lecturer';
 <h2>Attendance Records</h2>
 
 <table>
-
 <tr>
 
 <th>Name</th>
